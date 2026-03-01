@@ -1,0 +1,105 @@
+body{
+            background-color: coral;
+        }
+
+        a, image{
+            display: block;
+        }
+a{
+    margin: 50px 20px;
+    text-decoration: none;
+    color: black;
+}
+
+#parrafoespecial{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.parrafo{
+    color: blue;
+    font-style: italic;
+}
+
+.btn-1 {
+    display: inline-block;
+    background-color:blueviolet;
+    padding: 15px 35px;
+    color: aliceblue;
+}
+
+.btn-2{
+    background-color: aqua;
+    padding: 15px 35px;
+    border: 0;
+    cursor: pointer; /* manito en el boton */
+}
+
+.contenedor {
+    margin-top: 100px;
+}
+/*
+*,
+::after,
+::before{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.nav{
+    background-color: black;
+}
+
+.nav_container{
+    background-color: red;
+
+width: min(90%, 1200px);
+margin: 0 auto;
+display: flex;
+align-items: center;
+justify-content: space-between;
+height: 80px;
+}
+
+.nav_list{
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    gap: 2rem;
+    text-align: center;
+    padding: 1.5rem 5%;
+    background-color: blue;
+    list-style: none;
+}
+
+.nav_figure, .nav_toggle{
+    z-index: 10;
+}
+
+.nav_container:(nav_input:checked){
+background-color: red;
+}
+
+.nav_toggle{
+    margin-top: 30px;
+    width: 100px;
+    height: 100px;
+    background-image: url("./Imagenes/menu.png");
+    background-size: cover;
+    cursor: pointer;
+}
+
+.nav_input{
+    width: 40px;
+    height: 40px;
+}
+
+.nav_link{
+    color: white;
+    text-decoration: none;
+}*/
